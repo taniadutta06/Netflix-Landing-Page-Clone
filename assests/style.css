@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+header{
+    background-image: url(./images/backgroundimage.jpg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    position: relative;
+}
+header .box{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.6;
+    position: absolute;
+    z-index: 1;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    max-width: 80vw;
+    margin: 0px 150px 0px 100px;
+    height: 20px;
+    top: 20px;
+    z-index: 10;
+}
+nav img{
+    z-index: 10;
+}
+.btn{
+    padding: 3px 15px;
+    background-color: rgba(25, 25, 25, 0.5);
+    color: white;
+    border: 4px;
+    font-size: larger;
+    font-weight: 500;
+    border-radius: 5px;
+}
+.btn-sign{
+    background-color: red;
+    color: white;
+    padding: 3px 15px;
+    border: 4px;
+    font-size: larger;
+    font-weight: 500;
+    border-radius: 5px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    z-index: 10;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    gap: 10px;
+    max-width: 38vw;
+    height: 100%;
+    margin-top: 30px;
+}
+.container> :nth-child(1){
+    font-size: 50px;
+    font-weight: 700px;
+    text-align: center;
+    margin: 0px 0px 16px;
+    font-family: Helvetica, sans-serif;
+    font-weight: bolder;
+}
+.container> :nth-child(2){
+    text-align: center;
+    margin: 0px 0px 10px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.container> :nth-child(3){
+    margin: 0px 0px 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+
+}
+.search{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+.btn-start{
+     height: 53px;
+    padding: 0 28px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 600;
+    width: 200px;
+    
+}
+.search input{
+     width: 400px;
+    height: 53px;
+    padding: 0 16px;
+    font-size: 16px;
+    background: rgba(22,22,22,0.7);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 4px;
+    color: white;
+    outline: none;
+}
+.search input::placeholder{
+    color: #b3b3b3;
+}
+.serach button:hover{
+    background-color: #c11119;
+}
